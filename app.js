@@ -93,7 +93,7 @@
       .then(function (h) {
         (h.H || []).forEach(function (x) {
           L.push({d: {hors: x[0], cote: x[1] + "-" + x[2] + "/" + x[3], fonds: x[1], bob: []}, loc: x[4],
-                  a0: x[5], a1: x[6] || x[5], eg: "", file: "", film: "", uz: "Ismail",
+                  a0: x[5], a1: x[6] || x[5], eg: "", file: "", film: "", uz: x[8] || "Ismail",
                   url: x[7] || "", vs: [], f: fold(x[4])});
         });
         if (q.value) cherche();
